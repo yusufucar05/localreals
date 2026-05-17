@@ -18,7 +18,7 @@ void main() {
 }
 
 class LocalReelsApp extends StatelessWidget {
-  const LocalReelsApp({Key? key}) : super(key: key);
+  const LocalReelsApp({super.key});
 
   @override
   Widget build(BuildContext context) {
